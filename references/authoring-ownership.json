@@ -16,6 +16,12 @@
     "agentExistingRepositoryArtifact": "proposal"
   },
   "principals": {
+    "daniel@edge.app": {
+      "displayName": "Daniel Malara"
+    },
+    "david@edge.app": {
+      "displayName": "David Coen"
+    },
     "jared@edge.app": {
       "displayName": "Jared Pearson"
     },
@@ -24,6 +30,16 @@
     }
   },
   "grants": [
+    {
+      "artifact": "skills/edge-reviews",
+      "principal": "daniel@edge.app",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-reviews",
+      "principal": "david@edge.app",
+      "role": "maintainer"
+    },
     {
       "artifact": "skills/testrail",
       "principal": "rj@airbitz.co",
