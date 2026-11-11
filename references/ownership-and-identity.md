@@ -1,8 +1,7 @@
 # Ownership and Cross-Channel Identity
 
 `authoring-ownership.json` is the authority registry for repository/workspace
-skills and plugins. It does not govern OpenClaw-managed Workshop proposal
-storage.
+skills and plugins. It does not govern OpenClaw-managed Workshop storage.
 
 ## Resolve the requester
 
@@ -43,7 +42,7 @@ change. Git provenance records the owner request.
 - New teammate-requested and agent-created skills default to Workshop.
 - An unlisted teammate's suggestion for an existing repository artifact is
   staged as a proposal/branch; it is not applied live.
-- Workshop-owned proposals retain their own OpenClaw lifecycle. Do not create a
+- Workshop-owned skills retain their own OpenClaw lifecycle. Do not create a
   duplicate Workshop skill merely to bypass a repository permission boundary.
 
 ## Adopt elsewhere

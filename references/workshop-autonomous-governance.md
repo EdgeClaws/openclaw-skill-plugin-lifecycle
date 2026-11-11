@@ -13,7 +13,6 @@ workspace skill files. The lifecycle bundle remains the sole policy owner.
 
 ## Covered lanes
 
-- detached per-turn experience review in Workshop `propose` mode;
 - detached per-turn maintenance in Workshop `auto` mode;
 - the system-owned weekly collection review enabled by `auto` mode.
 
@@ -72,10 +71,10 @@ The standalone source is
 nonstandard workspace. Run `openclaw config validate` and
 `openclaw plugins inspect workshop-governance-context --runtime --json`.
 
-The loaded plugin must register exactly `before_prompt_build`,
-`cron_reconciled`, and `cron_changed`. Restart the Gateway after plugin code
-or discovery-path changes so it receives the cron reconciliation baseline, but
-follow the host's restart-authorization policy.
+The loaded plugin must register `before_prompt_build`, `before_agent_run`,
+`agent_end`, `skill_changed`, `cron_reconciled`, and `cron_changed`. Restart the
+Gateway after plugin code or discovery-path changes so it receives the cron
+reconciliation baseline, but follow the host's restart-authorization policy.
 
 ## Proof before relying on it
 
@@ -83,14 +82,25 @@ follow the host's restart-authorization policy.
 2. Inspect the loaded runtime and confirm registrations for
    `before_prompt_build`, `cron_reconciled`, and `cron_changed`.
 3. In an isolated OpenClaw state/workspace, prove identical lifecycle context
-   and both registries reach per-turn `propose`, per-turn `auto`, and weekly
-   `auto` reviews.
+   and both registries reach per-turn and weekly `auto` reviews.
 4. Prove an ordinary turn receives no injected context.
 5. Re-run the contract tests after OpenClaw upgrades because the review run and
    cron identities are host contracts.
 
 ## Auto mode remains separately gated
 
-This plugin supplies governance awareness only. It does not create Git commits,
-rollback snapshots, or recovery points. Do not enable Workshop `auto` until the
-Git/provenance and recovery gates in the parent skill are independently proven.
+This plugin supplies governance awareness and, when configured, creates or
+verifies Git provenance commits. Workshop also keeps restorable item versions.
+Do not enable Workshop `auto` until the Git/provenance and recovery gates in the
+parent skill are independently proven.
+
+## Current host state
+
+- **2026-11-11:** Workshop Governance v0.5.0 targets OpenClaw 2026.11.3,
+  `skills.workshop.autonomous.mode=auto`, and `autoCommitProvenance=true`.
+- OpenClaw removed pre-apply proposal evaluation. Canonical context injection is
+  now the pre-write protection; `skill_changed` emits a high-signal post-write
+  audit error if a Workshop skill duplicates a workspace-owned skill.
+- The system-owned weekly collection job remains disabled from its historical
+  failure state. Testing startup reconciliation requires an explicitly approved
+  Gateway restart.

@@ -1,9 +1,9 @@
 # Git Provenance for Skills and Plugins
 
 Every repository-owned skill or plugin change needs a commit that explains what
-changed and why the actor was authorized. Direct Workshop `auto` maintenance
-also needs one. Workshop proposal/apply changes use Workshop's immutable
-revision, event, provenance, and rollback records instead.
+changed and why the actor was authorized. Autonomous Workshop `auto`
+maintenance also needs one. Ordinary foreground Workshop writes use Workshop's
+restorable version/change history instead.
 
 ## Before editing
 
@@ -64,5 +64,5 @@ in commit metadata.
 
 For a teammate proposal, a proposal-branch commit is auditability, not approval
 to merge or activate it. Direct Workshop `auto` work without its required
-provenance commit is incomplete; proposal/apply work relies on its managed
-Workshop record instead.
+provenance commit is incomplete; ordinary Workshop work relies on its managed
+version/change record instead.

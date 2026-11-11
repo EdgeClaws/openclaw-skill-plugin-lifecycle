@@ -37,7 +37,7 @@ check "skill routes to IDENTITY preferences" grep -q 'IDENTITY.md' "$skill_file"
 check "owner-requested new skills default to workspace skills" grep -q "owner-requested durable skill" "$skill_file"
 check "Workshop requires explicit owner routing or existing ownership" grep -q 'Use `workshop-skills/` only when they explicitly ask' "$skill_file"
 check "teammate new skills default to Workshop" grep -q "requester's Workshop collection by default" "$skill_file"
-check "Workshop proposal history avoids duplicate Git" grep -q 'duplicate Git requirement' "$skill_file"
+check "Workshop version history avoids duplicate Git" grep -q 'duplicate Git requirement' "$skill_file"
 
 if test -f "$workspace_dir/AGENTS.md"; then
   check "AGENTS routes directly to lifecycle skill" grep -q 'skills/openclaw-skill-plugin-lifecycle/SKILL.md' "$workspace_dir/AGENTS.md"
