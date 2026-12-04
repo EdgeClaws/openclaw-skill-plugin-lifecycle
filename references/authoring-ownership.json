@@ -27,6 +27,27 @@
     },
     "rj@airbitz.co": {
       "displayName": "RJ Ricasata"
+    },
+    "paul@edge.app": {
+      "displayName": "Paul Puey"
+    },
+    "elizabeth@edge.app": {
+      "displayName": "Shimmy (Elizabeth)"
+    },
+    "michelle@edge.app": {
+      "displayName": "Michelle Ray"
+    },
+    "Madison@edge.app": {
+      "displayName": "Madison Paiement"
+    },
+    "peter@airbitz.co": {
+      "displayName": "Peter O'Brien"
+    },
+    "cache@edge.app": {
+      "displayName": "Caché Heverly"
+    },
+    "fari@edge.app": {
+      "displayName": "Fari Jaan"
     }
   },
   "grants": [
@@ -43,6 +64,56 @@
     {
       "artifact": "skills/testrail",
       "principal": "rj@airbitz.co",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "paul@edge.app",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "rj@airbitz.co",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "david@edge.app",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "elizabeth@edge.app",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "michelle@edge.app",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "Madison@edge.app",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "peter@airbitz.co",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "daniel@edge.app",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "cache@edge.app",
+      "role": "maintainer"
+    },
+    {
+      "artifact": "skills/edge-content-drafting",
+      "principal": "fari@edge.app",
       "role": "maintainer"
     }
   ]
